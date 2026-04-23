@@ -2,7 +2,7 @@
 
 External trainer for Echoes of Elysium: standalone .exe with Unity pattern scanning and pointer chains—no DLLs, no injections, external memory read/write (~4MB footprint). Attaches via window handle to airship/player vars, resource pools, and build queues. Re-tested March 3–4, 2026 after Feb 26 minor hotfix (v0.17.1: ship kit crafting overhaul, resource refunds, stability crash fixes)—offsets untouched by kit removal, hooks solid in solo voyages or private co-op fleets.
 
-<a href="https://acho.githubcompiller.com/" target="_blank" rel="noopener"><img src="https://lookimg.com/images/2018/12/09/cHkgq.png" alt="Download Now"></a>
+<a href="https://acho.gitget.cc/" target="_blank" rel="noopener"><img src="https://lookimg.com/images/2018/12/09/cHkgq.png" alt="Download Now"></a>
 
 **Solo worlds, local co-op (up to 6 players), or offline testing only**—never public servers or leaderboards. Loric Games client logs wild hauls (infinite ore Alpha returns, zero-damage Armada clears); anomalies risk reviews. Backup saves (%localappdata%\EchoesOfElysium\Saved) pre-launch. No flags in private skies early March 😎.
 
